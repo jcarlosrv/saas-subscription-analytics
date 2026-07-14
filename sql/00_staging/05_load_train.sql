@@ -1,0 +1,1 @@
+\copy stg_train FROM '/tmp/train_v2.csv' WITH (FORMAT csv, HEADER true)

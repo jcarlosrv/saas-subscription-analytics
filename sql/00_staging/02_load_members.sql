@@ -1,0 +1,1 @@
+\copy stg_members FROM '/tmp/members_v3.csv' WITH (FORMAT csv, HEADER true)

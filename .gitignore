@@ -4,5 +4,6 @@ EXECUTION_PLAN.md
 
 #data
 *.csv
-*csv.gz
+*.csv.gz
 *.zip
+data/**

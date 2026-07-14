@@ -1,0 +1,1 @@
+\copy stg_transactions_v2 FROM '/tmp/transactions_v2.csv' WITH (FORMAT csv, HEADER true)
