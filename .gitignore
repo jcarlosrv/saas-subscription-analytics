@@ -1,0 +1,8 @@
+#enviroment
+.env
+EXECUTION_PLAN.md
+
+#data
+*.csv
+*csv.gz
+*.zip
